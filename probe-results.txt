@@ -1,0 +1,11 @@
+sparkwatch testnet probe
+date (UTC): 2026-12-03T02:58:12Z
+runner: Linux 7.0.0-1018-aws x86_64
+
+TCP_OK 95.179.133.22:18168
+TCP_FAIL 45.63.5.36:18168
+
+firo-0.14.18.2-linux64.tar.gz: OK
+SHA256_OK firo-0.14.18.2-linux64.tar.gz
+firod path: ./firo-420fdb81d33a/bin/firod
+Firo Core Daemon version v0.14.18.2-420fdb81d
