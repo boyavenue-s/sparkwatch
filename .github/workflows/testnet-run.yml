@@ -1,0 +1,176 @@
+name: testnet-run
+
+# Stage 2: full sparkwatch end-to-end run against a real firod on testnet.
+# GitHub-hosted runners have direct internet, so firod can do P2P sync here
+# (the local VM and Simular Box are proxy-only and cannot).
+#
+# Resumability: the testnet datadir is kept in actions/cache under a unique
+# key per run, restored via restore-keys prefix match. The sync step has a
+# time budget; if the chain is not fully synced when the budget ends, the
+# node is stopped gracefully, progress is committed back, and a later run
+# (push a change to testnet-run.trigger) resumes from the cache.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/testnet-run.yml'
+      - 'testnet-run.trigger'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download and verify firod v0.14.18.2
+        run: |
+          set -e
+          base="https://github.com/firoorg/firo/releases/download/v0.14.18.2"
+          cd "$RUNNER_TEMP"
+          curl -fsSLO "$base/firo-0.14.18.2-linux64.tar.gz"
+          curl -fsSLO "$base/SHA256SUMS"
+          grep 'firo-0.14.18.2-linux64.tar.gz' SHA256SUMS > sums.txt
+          sha256sum -c sums.txt
+          tar -xzf firo-0.14.18.2-linux64.tar.gz
+          echo "FIRO_BIN=$RUNNER_TEMP/firo-420fdb81d33a/bin" >> "$GITHUB_ENV"
+
+      - name: Restore testnet datadir cache
+        uses: actions/cache@v4
+        with:
+          path: firo-data
+          key: firo-testnet-datadir-${{ github.run_id }}
+          restore-keys: |
+            firo-testnet-datadir-
+
+      - name: Sync testnet and run sparkwatch
+        timeout-minutes: 300
+        run: |
+          set +e
+          WS="$GITHUB_WORKSPACE"
+          DATA="$WS/firo-data"
+          FIROD="$FIRO_BIN/firod"
+          CLI="$FIRO_BIN/firo-cli -testnet -datadir=$DATA"
+          mkdir -p "$DATA"
+          rm -f "$DATA/testnet3/.lock"
+          {
+            echo "sparkwatch testnet end-to-end run"
+            echo "date (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "runner: $(uname -srm)"
+            "$FIROD" --version | head -1
+          } > "$WS/testnet-progress.txt"
+
+          "$FIROD" -testnet -datadir="$DATA" -daemon -server -txindex=0
+          echo "firod start exit: $?" >> "$WS/testnet-progress.txt"
+
+          # Wait for RPC to come up.
+          up=0
+          for i in $(seq 1 60); do
+            if $CLI getblockchaininfo >/dev/null 2>&1; then up=1; break; fi
+            sleep 5
+          done
+          if [ "$up" != "1" ]; then
+            echo "RPC_NEVER_CAME_UP" >> "$WS/testnet-progress.txt"
+            tail -50 "$DATA/testnet3/debug.log" >> "$WS/testnet-progress.txt" 2>/dev/null
+            exit 1
+          fi
+
+          # Sync loop with a time budget (270 min), so the job can still
+          # stop the node gracefully and save cache afterwards.
+          BUDGET=16200
+          start=$(date +%s)
+          synced=0
+          while true; do
+            info=$($CLI getblockchaininfo 2>/dev/null)
+            blocks=$(echo "$info" | jq -r '.blocks // 0')
+            headers=$(echo "$info" | jq -r '.headers // 0')
+            ibd=$(echo "$info" | jq -r '.initialblockdownload // true')
+            peers=$($CLI getconnectioncount 2>/dev/null || echo '?')
+            now=$(date +%s); elapsed=$((now-start))
+            echo "$(date -u +%H:%M:%S) blocks=$blocks headers=$headers ibd=$ibd peers=$peers elapsed=${elapsed}s" >> "$WS/testnet-progress.txt"
+            if [ "$ibd" = "false" ] && [ "$blocks" -ge "$headers" ] && [ "$blocks" -gt 0 ]; then
+              synced=1; break
+            fi
+            if [ "$elapsed" -ge "$BUDGET" ]; then break; fi
+            sleep 60
+          done
+
+          if [ "$synced" != "1" ]; then
+            echo "SYNC_INCOMPLETE blocks=$blocks headers=$headers" >> "$WS/testnet-progress.txt"
+            $CLI stop >/dev/null 2>&1
+            sleep 10
+            exit 0
+          fi
+
+          echo "SYNCED blocks=$blocks" >> "$WS/testnet-progress.txt"
+
+          # Find Spark names on testnet and run sparkwatch against the node.
+          T="$WS/testnet-transcript.txt"
+          {
+            echo "=== sparkwatch testnet end-to-end transcript ==="
+            echo "date (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "network: testnet"
+            "$FIROD" --version | head -1
+            echo
+            echo "\$ firo-cli -testnet getblockchaininfo (excerpt)"
+            $CLI getblockchaininfo | jq '{chain, blocks, headers, verificationprogress, initialblockdownload}'
+            echo
+            echo "\$ firo-cli -testnet getsparknames false"
+            $CLI getsparknames false > "$WS/testnet-names.json"
+            echo "exit code: $?"
+            echo "names returned: $(jq 'length' "$WS/testnet-names.json" 2>/dev/null || echo 'unparseable')"
+            head -c 2000 "$WS/testnet-names.json"
+            echo
+          } 2>&1 | tee "$T"
+
+          NAME=$(jq -r '.[0].name // empty' "$WS/testnet-names.json" 2>/dev/null)
+          if [ -z "$NAME" ]; then
+            {
+              echo
+              echo "NO_SPARK_NAMES_ON_TESTNET: getsparknames returned no entries."
+            } | tee -a "$T"
+          else
+            {
+              echo
+              echo "\$ python3 sparkwatch.py --rpc-url http://127.0.0.1:18888 --cookie-file firo-data/testnet3/.cookie check @$NAME"
+            } | tee -a "$T"
+            ( cd "$WS" && python3 sparkwatch.py --rpc-url http://127.0.0.1:18888 \
+                --cookie-file "$DATA/testnet3/.cookie" check "@$NAME" ) 2>&1 | tee -a "$T"
+            echo "sparkwatch check exit code: ${PIPESTATUS[0]}" | tee -a "$T"
+            {
+              echo
+              echo "\$ python3 sparkwatch.py --rpc-url http://127.0.0.1:18888 --cookie-file firo-data/testnet3/.cookie scan --days 3650"
+            } | tee -a "$T"
+            ( cd "$WS" && timeout 600 python3 sparkwatch.py --rpc-url http://127.0.0.1:18888 \
+                --cookie-file "$DATA/testnet3/.cookie" scan --days 3650 ) 2>&1 | tee -a "$T"
+            echo "sparkwatch scan exit code: ${PIPESTATUS[0]}" | tee -a "$T"
+          fi
+
+          $CLI stop >/dev/null 2>&1
+          sleep 10
+          echo "DONE" >> "$WS/testnet-progress.txt"
+
+      - name: Upload transcript artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: testnet-run-output
+          path: |
+            testnet-transcript.txt
+            testnet-progress.txt
+            testnet-names.json
+          if-no-files-found: ignore
+
+      - name: Commit results back
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add testnet-transcript.txt testnet-progress.txt 2>/dev/null || true
+          git commit -m "testnet run results [skip ci]" || echo "nothing to commit"
+          git push || echo "push failed (will retry next run)"
