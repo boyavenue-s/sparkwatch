@@ -63,9 +63,20 @@ jobs:
             echo "date (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             echo "runner: $(uname -srm)"
             "$FIROD" --version | head -1
+            echo "addnodes: 95.179.133.22:18168 (evo1) 45.63.5.36:18168 (evo2) 52.175.244.22:18168 (fixed seed pnSeed6_test) evo1.firo.org evo2.firo.org"
           } > "$WS/testnet-progress.txt"
 
-          "$FIROD" -testnet -datadir="$DATA" -daemon -server -txindex=0
+          # Runs 1-3 relied on DNS seeds alone and never received a single
+          # header (peers 0-1, blocks=0 headers=0 for 270 min each).
+          # Force connections to every testnet seed in the Firo source:
+          # DNS seeds evo1/evo2 (chainparams.cpp) and the fixed seed
+          # pnSeed6_test (chainparamsseeds.h = 52.175.244.22:18168).
+          "$FIROD" -testnet -datadir="$DATA" -daemon -server -txindex=0 \
+            -addnode=95.179.133.22:18168 \
+            -addnode=45.63.5.36:18168 \
+            -addnode=52.175.244.22:18168 \
+            -addnode=evo1.firo.org:18168 \
+            -addnode=evo2.firo.org:18168
           echo "firod start exit: $?" >> "$WS/testnet-progress.txt"
 
           # Wait for RPC to come up.
@@ -99,6 +110,14 @@ jobs:
             if [ "$elapsed" -ge "$BUDGET" ]; then break; fi
             sleep 60
           done
+
+          # Diagnostics: append the tail of debug.log (success or timeout)
+          # so a failed sync finally shows WHY peers served no headers.
+          {
+            echo "--- debug.log tail (last 100 lines, end of sync loop) ---"
+            tail -100 "$DATA/testnet3/debug.log" 2>/dev/null || echo "(debug.log not found)"
+            echo "--- end debug.log tail ---"
+          } >> "$WS/testnet-progress.txt"
 
           if [ "$synced" != "1" ]; then
             echo "SYNC_INCOMPLETE blocks=$blocks headers=$headers" >> "$WS/testnet-progress.txt"
