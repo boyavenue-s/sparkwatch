@@ -1,0 +1,66 @@
+name: testnet-probe
+
+# Stage 1 probe for the sparkwatch testnet end-to-end run.
+# Question it answers: can a GitHub-hosted runner (direct internet) open a
+# raw TCP connection to Firo testnet P2P seeds on port 18168, and does the
+# official firod v0.14.18.2 binary verify and run there?
+# Results are committed back to the repo as probe-results.txt.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/testnet-probe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Probe TCP egress and firod binary
+        run: |
+          set +e
+          {
+            echo "sparkwatch testnet probe"
+            echo "date (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "runner: $(uname -srm)"
+            echo
+            for target in 95.179.133.22:18168 45.63.5.36:18168; do
+              host="${target%:*}"
+              port="${target#*:}"
+              if timeout 10 bash -c "cat < /dev/null > /dev/tcp/${host}/${port}" 2>/dev/null; then
+                echo "TCP_OK ${target}"
+              else
+                echo "TCP_FAIL ${target}"
+              fi
+            done
+            echo
+            cd "$RUNNER_TEMP"
+            base="https://github.com/firoorg/firo/releases/download/v0.14.18.2"
+            curl -fsSLO "$base/firo-0.14.18.2-linux64.tar.gz"
+            curl -fsSLO "$base/SHA256SUMS"
+            grep 'firo-0.14.18.2-linux64.tar.gz' SHA256SUMS > sums.txt
+            if sha256sum -c sums.txt; then
+              echo "SHA256_OK firo-0.14.18.2-linux64.tar.gz"
+            else
+              echo "SHA256_FAIL firo-0.14.18.2-linux64.tar.gz"
+            fi
+            tar -xzf firo-0.14.18.2-linux64.tar.gz
+            FIROD="$(find . -name firod -type f | head -1)"
+            echo "firod path: ${FIROD}"
+            "${FIROD}" --version | head -1
+          } 2>&1 | tee "$GITHUB_WORKSPACE/probe-results.txt"
+
+      - name: Commit probe results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add probe-results.txt
+          git commit -m "testnet probe results [skip ci]" || echo "nothing to commit"
+          git push
