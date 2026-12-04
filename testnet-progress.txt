@@ -1,381 +1,381 @@
 sparkwatch testnet end-to-end run
-date (UTC): 2026-12-04T09:26:33Z
+date (UTC): 2026-12-04T19:12:23Z
 runner: Linux 7.0.0-1020-azure x86_64
 Firo Core Daemon version v0.14.18.2-420fdb81d
 addnodes: 95.179.133.22:18168 (evo1) 45.63.5.36:18168 (evo2) 52.175.244.22:18168 (fixed seed pnSeed6_test) evo1.firo.org evo2.firo.org
 onlynet: ipv4 (forced IPv4-only; run 5 debug.log showed IPv6 peers failing 'Network is unreachable' on this runner)
 firod start exit: 0
-09:26:39 blocks=0 headers=0 ibd=true peers=1 elapsed=0s
-09:27:39 blocks=0 headers=0 ibd=true peers=0 elapsed=60s
-09:28:39 blocks=0 headers=0 ibd=true peers=1 elapsed=120s
-09:29:39 blocks=0 headers=0 ibd=true peers=1 elapsed=180s
-09:30:39 blocks=0 headers=0 ibd=true peers=1 elapsed=240s
-09:31:39 blocks=0 headers=0 ibd=true peers=1 elapsed=300s
-09:32:39 blocks=0 headers=0 ibd=true peers=1 elapsed=360s
-09:33:39 blocks=0 headers=0 ibd=true peers=1 elapsed=420s
-09:34:39 blocks=0 headers=0 ibd=true peers=1 elapsed=480s
-09:35:39 blocks=0 headers=0 ibd=true peers=1 elapsed=540s
-09:36:39 blocks=0 headers=0 ibd=true peers=0 elapsed=600s
-09:37:39 blocks=0 headers=0 ibd=true peers=1 elapsed=660s
-09:38:39 blocks=0 headers=0 ibd=true peers=1 elapsed=720s
-09:39:39 blocks=0 headers=0 ibd=true peers=1 elapsed=780s
-09:40:39 blocks=0 headers=0 ibd=true peers=1 elapsed=840s
-09:41:39 blocks=0 headers=0 ibd=true peers=1 elapsed=900s
-09:42:39 blocks=0 headers=0 ibd=true peers=1 elapsed=960s
-09:43:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1020s
-09:44:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1080s
-09:45:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1140s
-09:46:39 blocks=0 headers=0 ibd=true peers=0 elapsed=1200s
-09:47:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1260s
-09:48:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1320s
-09:49:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1380s
-09:50:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1440s
-09:51:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1500s
-09:52:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1560s
-09:53:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1620s
-09:54:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1680s
-09:55:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1740s
-09:56:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1800s
-09:57:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1860s
-09:58:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1920s
-09:59:39 blocks=0 headers=0 ibd=true peers=1 elapsed=1980s
-10:00:39 blocks=0 headers=0 ibd=true peers=1 elapsed=2040s
-10:01:39 blocks=0 headers=0 ibd=true peers=1 elapsed=2100s
-10:02:39 blocks=0 headers=0 ibd=true peers=0 elapsed=2160s
-10:03:39 blocks=0 headers=0 ibd=true peers=1 elapsed=2220s
-10:04:39 blocks=0 headers=0 ibd=true peers=1 elapsed=2280s
-10:05:39 blocks=0 headers=0 ibd=true peers=1 elapsed=2340s
-10:06:39 blocks=0 headers=0 ibd=true peers=1 elapsed=2400s
-10:07:39 blocks=0 headers=0 ibd=true peers=1 elapsed=2460s
-10:08:39 blocks=0 headers=0 ibd=true peers=1 elapsed=2520s
-10:09:39 blocks=0 headers=0 ibd=true peers=1 elapsed=2580s
-10:10:39 blocks=0 headers=0 ibd=true peers=1 elapsed=2640s
-10:11:40 blocks=0 headers=0 ibd=true peers=1 elapsed=2701s
-10:12:40 blocks=0 headers=0 ibd=true peers=1 elapsed=2761s
-10:13:40 blocks=0 headers=0 ibd=true peers=1 elapsed=2821s
-10:14:40 blocks=0 headers=0 ibd=true peers=0 elapsed=2881s
-10:15:40 blocks=0 headers=0 ibd=true peers=1 elapsed=2941s
-10:16:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3001s
-10:17:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3061s
-10:18:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3121s
-10:19:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3181s
-10:20:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3241s
-10:21:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3301s
-10:22:40 blocks=0 headers=0 ibd=true peers=0 elapsed=3361s
-10:23:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3421s
-10:24:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3481s
-10:25:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3541s
-10:26:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3601s
-10:27:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3661s
-10:28:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3721s
-10:29:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3781s
-10:30:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3841s
-10:31:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3901s
-10:32:40 blocks=0 headers=0 ibd=true peers=1 elapsed=3961s
-10:33:40 blocks=0 headers=0 ibd=true peers=0 elapsed=4021s
-10:34:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4081s
-10:35:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4141s
-10:36:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4201s
-10:37:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4261s
-10:38:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4321s
-10:39:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4381s
-10:40:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4441s
-10:41:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4501s
-10:42:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4561s
-10:43:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4621s
-10:44:40 blocks=0 headers=0 ibd=true peers=0 elapsed=4681s
-10:45:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4741s
-10:46:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4801s
-10:47:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4861s
-10:48:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4921s
-10:49:40 blocks=0 headers=0 ibd=true peers=1 elapsed=4981s
-10:50:40 blocks=0 headers=0 ibd=true peers=1 elapsed=5041s
-10:51:40 blocks=0 headers=0 ibd=true peers=0 elapsed=5101s
-10:52:40 blocks=0 headers=0 ibd=true peers=1 elapsed=5161s
-10:53:40 blocks=0 headers=0 ibd=true peers=1 elapsed=5221s
-10:54:40 blocks=0 headers=0 ibd=true peers=1 elapsed=5281s
-10:55:40 blocks=0 headers=0 ibd=true peers=1 elapsed=5341s
-10:56:40 blocks=0 headers=0 ibd=true peers=1 elapsed=5401s
-10:57:41 blocks=0 headers=0 ibd=true peers=1 elapsed=5462s
-10:58:41 blocks=0 headers=0 ibd=true peers=1 elapsed=5522s
-10:59:41 blocks=0 headers=0 ibd=true peers=1 elapsed=5582s
-11:00:41 blocks=0 headers=0 ibd=true peers=1 elapsed=5642s
-11:01:41 blocks=0 headers=0 ibd=true peers=1 elapsed=5702s
-11:02:41 blocks=0 headers=0 ibd=true peers=1 elapsed=5762s
-11:03:41 blocks=0 headers=0 ibd=true peers=1 elapsed=5822s
-11:04:41 blocks=0 headers=0 ibd=true peers=0 elapsed=5882s
-11:05:41 blocks=0 headers=0 ibd=true peers=1 elapsed=5942s
-11:06:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6002s
-11:07:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6062s
-11:08:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6122s
-11:09:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6182s
-11:10:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6242s
-11:11:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6302s
-11:12:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6362s
-11:13:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6422s
-11:14:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6482s
-11:15:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6542s
-11:16:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6602s
-11:17:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6662s
-11:18:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6722s
-11:19:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6782s
-11:20:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6842s
-11:21:41 blocks=0 headers=0 ibd=true peers=1 elapsed=6902s
-11:22:41 blocks=0 headers=0 ibd=true peers=0 elapsed=6962s
-11:23:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7022s
-11:24:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7082s
-11:25:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7142s
-11:26:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7202s
-11:27:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7262s
-11:28:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7322s
-11:29:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7382s
-11:30:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7442s
-11:31:41 blocks=0 headers=0 ibd=true peers=0 elapsed=7502s
-11:32:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7562s
-11:33:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7622s
-11:34:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7682s
-11:35:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7742s
-11:36:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7802s
-11:37:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7862s
-11:38:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7922s
-11:39:41 blocks=0 headers=0 ibd=true peers=1 elapsed=7982s
-11:40:41 blocks=0 headers=0 ibd=true peers=1 elapsed=8042s
-11:41:41 blocks=0 headers=0 ibd=true peers=1 elapsed=8102s
-11:42:41 blocks=0 headers=0 ibd=true peers=0 elapsed=8162s
-11:43:42 blocks=0 headers=0 ibd=true peers=1 elapsed=8223s
-11:44:42 blocks=0 headers=0 ibd=true peers=1 elapsed=8283s
-11:45:42 blocks=0 headers=0 ibd=true peers=1 elapsed=8343s
-11:46:42 blocks=0 headers=0 ibd=true peers=1 elapsed=8403s
-11:47:42 blocks=0 headers=0 ibd=true peers=1 elapsed=8463s
-11:48:42 blocks=0 headers=0 ibd=true peers=1 elapsed=8523s
-11:49:42 blocks=0 headers=0 ibd=true peers=1 elapsed=8583s
-11:50:42 blocks=0 headers=0 ibd=true peers=1 elapsed=8643s
-11:51:42 blocks=0 headers=0 ibd=true peers=0 elapsed=8703s
-11:52:42 blocks=0 headers=0 ibd=true peers=1 elapsed=8763s
-11:53:42 blocks=0 headers=0 ibd=true peers=1 elapsed=8823s
-11:54:42 blocks=0 headers=0 ibd=true peers=1 elapsed=8883s
-11:55:42 blocks=0 headers=0 ibd=true peers=1 elapsed=8943s
-11:56:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9003s
-11:57:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9063s
-11:58:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9123s
-11:59:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9183s
-12:00:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9243s
-12:01:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9303s
-12:02:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9363s
-12:03:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9423s
-12:04:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9483s
-12:05:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9543s
-12:06:42 blocks=0 headers=0 ibd=true peers=0 elapsed=9603s
-12:07:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9663s
-12:08:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9723s
-12:09:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9783s
-12:10:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9843s
-12:11:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9903s
-12:12:42 blocks=0 headers=0 ibd=true peers=1 elapsed=9963s
-12:13:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10023s
-12:14:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10083s
-12:15:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10143s
-12:16:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10203s
-12:17:42 blocks=0 headers=0 ibd=true peers=0 elapsed=10263s
-12:18:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10323s
-12:19:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10383s
-12:20:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10443s
-12:21:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10503s
-12:22:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10563s
-12:23:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10623s
-12:24:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10683s
-12:25:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10743s
-12:26:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10803s
-12:27:42 blocks=0 headers=0 ibd=true peers=0 elapsed=10863s
-12:28:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10923s
-12:29:42 blocks=0 headers=0 ibd=true peers=1 elapsed=10983s
-12:30:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11044s
-12:31:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11104s
-12:32:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11164s
-12:33:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11224s
-12:34:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11284s
-12:35:43 blocks=0 headers=0 ibd=true peers=0 elapsed=11344s
-12:36:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11404s
-12:37:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11464s
-12:38:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11524s
-12:39:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11584s
-12:40:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11644s
-12:41:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11704s
-12:42:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11764s
-12:43:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11824s
-12:44:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11884s
-12:45:43 blocks=0 headers=0 ibd=true peers=1 elapsed=11944s
-12:46:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12004s
-12:47:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12064s
-12:48:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12124s
-12:49:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12184s
-12:50:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12244s
-12:51:43 blocks=0 headers=0 ibd=true peers=0 elapsed=12304s
-12:52:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12364s
-12:53:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12424s
-12:54:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12484s
-12:55:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12544s
-12:56:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12604s
-12:57:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12664s
-12:58:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12724s
-12:59:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12784s
-13:00:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12844s
-13:01:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12904s
-13:02:43 blocks=0 headers=0 ibd=true peers=1 elapsed=12964s
-13:03:43 blocks=0 headers=0 ibd=true peers=1 elapsed=13024s
-13:04:43 blocks=0 headers=0 ibd=true peers=1 elapsed=13084s
-13:05:43 blocks=0 headers=0 ibd=true peers=1 elapsed=13144s
-13:06:43 blocks=0 headers=0 ibd=true peers=0 elapsed=13204s
-13:07:43 blocks=0 headers=0 ibd=true peers=1 elapsed=13264s
-13:08:43 blocks=0 headers=0 ibd=true peers=1 elapsed=13324s
-13:09:43 blocks=0 headers=0 ibd=true peers=1 elapsed=13384s
-13:10:43 blocks=0 headers=0 ibd=true peers=0 elapsed=13444s
-13:11:43 blocks=0 headers=0 ibd=true peers=1 elapsed=13504s
-13:12:43 blocks=0 headers=0 ibd=true peers=1 elapsed=13564s
-13:13:43 blocks=0 headers=0 ibd=true peers=1 elapsed=13624s
-13:14:43 blocks=0 headers=0 ibd=true peers=1 elapsed=13684s
-13:15:43 blocks=0 headers=0 ibd=true peers=1 elapsed=13744s
-13:16:43 blocks=0 headers=0 ibd=true peers=1 elapsed=13804s
-13:17:44 blocks=0 headers=0 ibd=true peers=1 elapsed=13865s
-13:18:44 blocks=0 headers=0 ibd=true peers=1 elapsed=13925s
-13:19:44 blocks=0 headers=0 ibd=true peers=1 elapsed=13985s
-13:20:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14045s
-13:21:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14105s
-13:22:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14165s
-13:23:44 blocks=0 headers=0 ibd=true peers=0 elapsed=14225s
-13:24:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14285s
-13:25:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14345s
-13:26:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14405s
-13:27:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14465s
-13:28:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14525s
-13:29:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14585s
-13:30:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14645s
-13:31:44 blocks=0 headers=0 ibd=true peers=0 elapsed=14705s
-13:32:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14765s
-13:33:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14825s
-13:34:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14885s
-13:35:44 blocks=0 headers=0 ibd=true peers=1 elapsed=14945s
-13:36:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15005s
-13:37:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15065s
-13:38:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15125s
-13:39:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15185s
-13:40:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15245s
-13:41:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15305s
-13:42:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15365s
-13:43:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15425s
-13:44:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15485s
-13:45:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15545s
-13:46:44 blocks=0 headers=0 ibd=true peers=0 elapsed=15605s
-13:47:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15665s
-13:48:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15725s
-13:49:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15785s
-13:50:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15845s
-13:51:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15905s
-13:52:44 blocks=0 headers=0 ibd=true peers=1 elapsed=15965s
-13:53:44 blocks=0 headers=0 ibd=true peers=1 elapsed=16025s
-13:54:44 blocks=0 headers=0 ibd=true peers=1 elapsed=16085s
-13:55:44 blocks=0 headers=0 ibd=true peers=1 elapsed=16145s
-13:56:44 blocks=0 headers=0 ibd=true peers=1 elapsed=16205s
+19:12:28 blocks=0 headers=0 ibd=true peers=1 elapsed=0s
+19:13:28 blocks=0 headers=0 ibd=true peers=0 elapsed=60s
+19:14:28 blocks=0 headers=0 ibd=true peers=1 elapsed=120s
+19:15:28 blocks=0 headers=0 ibd=true peers=1 elapsed=180s
+19:16:28 blocks=0 headers=0 ibd=true peers=1 elapsed=240s
+19:17:28 blocks=0 headers=0 ibd=true peers=1 elapsed=300s
+19:18:28 blocks=0 headers=0 ibd=true peers=1 elapsed=360s
+19:19:28 blocks=0 headers=0 ibd=true peers=0 elapsed=420s
+19:20:28 blocks=0 headers=0 ibd=true peers=1 elapsed=480s
+19:21:28 blocks=0 headers=0 ibd=true peers=1 elapsed=540s
+19:22:28 blocks=0 headers=0 ibd=true peers=1 elapsed=600s
+19:23:28 blocks=0 headers=0 ibd=true peers=1 elapsed=660s
+19:24:28 blocks=0 headers=0 ibd=true peers=1 elapsed=720s
+19:25:28 blocks=0 headers=0 ibd=true peers=1 elapsed=780s
+19:26:28 blocks=0 headers=0 ibd=true peers=1 elapsed=840s
+19:27:28 blocks=0 headers=0 ibd=true peers=1 elapsed=900s
+19:28:28 blocks=0 headers=0 ibd=true peers=0 elapsed=960s
+19:29:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1020s
+19:30:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1080s
+19:31:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1140s
+19:32:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1200s
+19:33:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1260s
+19:34:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1320s
+19:35:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1380s
+19:36:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1440s
+19:37:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1500s
+19:38:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1560s
+19:39:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1620s
+19:40:28 blocks=0 headers=0 ibd=true peers=0 elapsed=1680s
+19:41:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1740s
+19:42:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1800s
+19:43:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1860s
+19:44:28 blocks=0 headers=0 ibd=true peers=1 elapsed=1920s
+19:45:29 blocks=0 headers=0 ibd=true peers=1 elapsed=1980s
+19:46:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2041s
+19:47:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2101s
+19:48:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2161s
+19:49:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2221s
+19:50:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2281s
+19:51:29 blocks=0 headers=0 ibd=true peers=0 elapsed=2341s
+19:52:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2401s
+19:53:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2461s
+19:54:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2521s
+19:55:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2581s
+19:56:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2641s
+19:57:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2701s
+19:58:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2761s
+19:59:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2821s
+20:00:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2881s
+20:01:29 blocks=0 headers=0 ibd=true peers=1 elapsed=2941s
+20:02:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3001s
+20:03:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3061s
+20:04:29 blocks=0 headers=0 ibd=true peers=0 elapsed=3121s
+20:05:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3181s
+20:06:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3241s
+20:07:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3301s
+20:08:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3361s
+20:09:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3421s
+20:10:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3481s
+20:11:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3541s
+20:12:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3601s
+20:13:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3661s
+20:14:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3721s
+20:15:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3781s
+20:16:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3841s
+20:17:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3901s
+20:18:29 blocks=0 headers=0 ibd=true peers=1 elapsed=3961s
+20:19:29 blocks=0 headers=0 ibd=true peers=1 elapsed=4021s
+20:20:29 blocks=0 headers=0 ibd=true peers=1 elapsed=4081s
+20:21:29 blocks=0 headers=0 ibd=true peers=1 elapsed=4141s
+20:22:29 blocks=0 headers=0 ibd=true peers=1 elapsed=4201s
+20:23:29 blocks=0 headers=0 ibd=true peers=1 elapsed=4261s
+20:24:29 blocks=0 headers=0 ibd=true peers=1 elapsed=4321s
+20:25:29 blocks=0 headers=0 ibd=true peers=1 elapsed=4381s
+20:26:29 blocks=0 headers=0 ibd=true peers=0 elapsed=4441s
+20:27:29 blocks=0 headers=0 ibd=true peers=1 elapsed=4501s
+20:28:29 blocks=0 headers=0 ibd=true peers=1 elapsed=4561s
+20:29:30 blocks=0 headers=0 ibd=true peers=1 elapsed=4622s
+20:30:30 blocks=0 headers=0 ibd=true peers=1 elapsed=4682s
+20:31:30 blocks=0 headers=0 ibd=true peers=1 elapsed=4742s
+20:32:30 blocks=0 headers=0 ibd=true peers=1 elapsed=4802s
+20:33:30 blocks=0 headers=0 ibd=true peers=1 elapsed=4862s
+20:34:30 blocks=0 headers=0 ibd=true peers=1 elapsed=4922s
+20:35:30 blocks=0 headers=0 ibd=true peers=1 elapsed=4982s
+20:36:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5042s
+20:37:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5102s
+20:38:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5162s
+20:39:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5222s
+20:40:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5282s
+20:41:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5342s
+20:42:30 blocks=0 headers=0 ibd=true peers=0 elapsed=5402s
+20:43:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5462s
+20:44:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5522s
+20:45:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5582s
+20:46:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5642s
+20:47:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5702s
+20:48:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5762s
+20:49:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5822s
+20:50:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5882s
+20:51:30 blocks=0 headers=0 ibd=true peers=1 elapsed=5942s
+20:52:30 blocks=0 headers=0 ibd=true peers=0 elapsed=6002s
+20:53:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6062s
+20:54:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6122s
+20:55:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6182s
+20:56:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6242s
+20:57:30 blocks=0 headers=0 ibd=true peers=0 elapsed=6302s
+20:58:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6362s
+20:59:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6422s
+21:00:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6482s
+21:01:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6542s
+21:02:30 blocks=0 headers=0 ibd=true peers=0 elapsed=6602s
+21:03:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6662s
+21:04:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6722s
+21:05:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6782s
+21:06:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6842s
+21:07:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6902s
+21:08:30 blocks=0 headers=0 ibd=true peers=1 elapsed=6962s
+21:09:30 blocks=0 headers=0 ibd=true peers=1 elapsed=7022s
+21:10:30 blocks=0 headers=0 ibd=true peers=1 elapsed=7082s
+21:11:30 blocks=0 headers=0 ibd=true peers=1 elapsed=7142s
+21:12:30 blocks=0 headers=0 ibd=true peers=1 elapsed=7202s
+21:13:31 blocks=0 headers=0 ibd=true peers=1 elapsed=7263s
+21:14:31 blocks=0 headers=0 ibd=true peers=1 elapsed=7323s
+21:15:31 blocks=0 headers=0 ibd=true peers=1 elapsed=7383s
+21:16:31 blocks=0 headers=0 ibd=true peers=0 elapsed=7443s
+21:17:31 blocks=0 headers=0 ibd=true peers=1 elapsed=7503s
+21:18:31 blocks=0 headers=0 ibd=true peers=1 elapsed=7563s
+21:19:31 blocks=0 headers=0 ibd=true peers=1 elapsed=7623s
+21:20:31 blocks=0 headers=0 ibd=true peers=1 elapsed=7683s
+21:21:31 blocks=0 headers=0 ibd=true peers=1 elapsed=7743s
+21:22:31 blocks=0 headers=0 ibd=true peers=1 elapsed=7803s
+21:23:31 blocks=0 headers=0 ibd=true peers=1 elapsed=7863s
+21:24:31 blocks=0 headers=0 ibd=true peers=1 elapsed=7923s
+21:25:31 blocks=0 headers=0 ibd=true peers=1 elapsed=7983s
+21:26:31 blocks=0 headers=0 ibd=true peers=0 elapsed=8043s
+21:27:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8103s
+21:28:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8163s
+21:29:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8223s
+21:30:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8283s
+21:31:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8343s
+21:32:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8403s
+21:33:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8463s
+21:34:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8523s
+21:35:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8583s
+21:36:31 blocks=0 headers=0 ibd=true peers=0 elapsed=8643s
+21:37:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8703s
+21:38:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8763s
+21:39:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8823s
+21:40:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8883s
+21:41:31 blocks=0 headers=0 ibd=true peers=1 elapsed=8943s
+21:42:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9003s
+21:43:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9063s
+21:44:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9123s
+21:45:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9183s
+21:46:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9243s
+21:47:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9303s
+21:48:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9363s
+21:49:31 blocks=0 headers=0 ibd=true peers=0 elapsed=9423s
+21:50:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9483s
+21:51:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9543s
+21:52:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9603s
+21:53:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9663s
+21:54:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9723s
+21:55:31 blocks=0 headers=0 ibd=true peers=1 elapsed=9783s
+21:56:32 blocks=0 headers=0 ibd=true peers=1 elapsed=9844s
+21:57:32 blocks=0 headers=0 ibd=true peers=1 elapsed=9904s
+21:58:32 blocks=0 headers=0 ibd=true peers=1 elapsed=9964s
+21:59:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10024s
+22:00:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10084s
+22:01:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10144s
+22:02:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10204s
+22:03:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10264s
+22:04:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10324s
+22:05:32 blocks=0 headers=0 ibd=true peers=0 elapsed=10384s
+22:06:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10444s
+22:07:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10504s
+22:08:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10564s
+22:09:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10624s
+22:10:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10684s
+22:11:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10744s
+22:12:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10804s
+22:13:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10864s
+22:14:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10924s
+22:15:32 blocks=0 headers=0 ibd=true peers=1 elapsed=10984s
+22:16:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11044s
+22:17:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11104s
+22:18:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11164s
+22:19:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11224s
+22:20:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11284s
+22:21:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11344s
+22:22:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11404s
+22:23:32 blocks=0 headers=0 ibd=true peers=0 elapsed=11464s
+22:24:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11524s
+22:25:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11584s
+22:26:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11644s
+22:27:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11704s
+22:28:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11764s
+22:29:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11824s
+22:30:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11884s
+22:31:32 blocks=0 headers=0 ibd=true peers=1 elapsed=11944s
+22:32:32 blocks=0 headers=0 ibd=true peers=1 elapsed=12004s
+22:33:32 blocks=0 headers=0 ibd=true peers=1 elapsed=12064s
+22:34:32 blocks=0 headers=0 ibd=true peers=1 elapsed=12124s
+22:35:32 blocks=0 headers=0 ibd=true peers=1 elapsed=12184s
+22:36:32 blocks=0 headers=0 ibd=true peers=1 elapsed=12244s
+22:37:32 blocks=0 headers=0 ibd=true peers=1 elapsed=12304s
+22:38:32 blocks=0 headers=0 ibd=true peers=1 elapsed=12364s
+22:39:32 blocks=0 headers=0 ibd=true peers=1 elapsed=12424s
+22:40:33 blocks=0 headers=0 ibd=true peers=0 elapsed=12485s
+22:41:33 blocks=0 headers=0 ibd=true peers=1 elapsed=12545s
+22:42:33 blocks=0 headers=0 ibd=true peers=1 elapsed=12605s
+22:43:33 blocks=0 headers=0 ibd=true peers=1 elapsed=12665s
+22:44:33 blocks=0 headers=0 ibd=true peers=1 elapsed=12725s
+22:45:33 blocks=0 headers=0 ibd=true peers=1 elapsed=12785s
+22:46:33 blocks=0 headers=0 ibd=true peers=1 elapsed=12845s
+22:47:33 blocks=0 headers=0 ibd=true peers=1 elapsed=12905s
+22:48:33 blocks=0 headers=0 ibd=true peers=0 elapsed=12965s
+22:49:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13025s
+22:50:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13085s
+22:51:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13145s
+22:52:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13205s
+22:53:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13265s
+22:54:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13325s
+22:55:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13385s
+22:56:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13445s
+22:57:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13505s
+22:58:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13565s
+22:59:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13625s
+23:00:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13685s
+23:01:33 blocks=0 headers=0 ibd=true peers=0 elapsed=13745s
+23:02:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13805s
+23:03:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13865s
+23:04:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13925s
+23:05:33 blocks=0 headers=0 ibd=true peers=1 elapsed=13985s
+23:06:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14045s
+23:07:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14105s
+23:08:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14165s
+23:09:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14225s
+23:10:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14285s
+23:11:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14345s
+23:12:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14405s
+23:13:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14465s
+23:14:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14525s
+23:15:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14585s
+23:16:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14645s
+23:17:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14705s
+23:18:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14765s
+23:19:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14825s
+23:20:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14885s
+23:21:33 blocks=0 headers=0 ibd=true peers=1 elapsed=14945s
+23:22:33 blocks=0 headers=0 ibd=true peers=1 elapsed=15005s
+23:23:33 blocks=0 headers=0 ibd=true peers=1 elapsed=15065s
+23:24:34 blocks=0 headers=0 ibd=true peers=1 elapsed=15126s
+23:25:34 blocks=0 headers=0 ibd=true peers=1 elapsed=15186s
+23:26:34 blocks=0 headers=0 ibd=true peers=1 elapsed=15246s
+23:27:34 blocks=0 headers=0 ibd=true peers=1 elapsed=15306s
+23:28:34 blocks=0 headers=0 ibd=true peers=1 elapsed=15366s
+23:29:34 blocks=0 headers=0 ibd=true peers=1 elapsed=15426s
+23:30:34 blocks=0 headers=0 ibd=true peers=0 elapsed=15486s
+23:31:34 blocks=0 headers=0 ibd=true peers=2 elapsed=15546s
+23:32:34 blocks=0 headers=0 ibd=true peers=1 elapsed=15606s
+23:33:34 blocks=0 headers=0 ibd=true peers=1 elapsed=15666s
+23:34:34 blocks=0 headers=0 ibd=true peers=1 elapsed=15726s
+23:35:34 blocks=0 headers=0 ibd=true peers=1 elapsed=15786s
+23:36:34 blocks=0 headers=0 ibd=true peers=0 elapsed=15846s
+23:37:34 blocks=0 headers=0 ibd=true peers=1 elapsed=15906s
+23:38:34 blocks=0 headers=0 ibd=true peers=1 elapsed=15966s
+23:39:34 blocks=0 headers=0 ibd=true peers=1 elapsed=16026s
+23:40:34 blocks=0 headers=0 ibd=true peers=1 elapsed=16086s
+23:41:34 blocks=0 headers=0 ibd=true peers=1 elapsed=16146s
+23:42:34 blocks=0 headers=0 ibd=true peers=1 elapsed=16206s
 --- debug.log tail (last 100 lines, end of sync loop) ---
-2026-12-04 13:47:41 CMasternodeSync::ProcessTick -- nTick 15666 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:47:47 CMasternodeSync::ProcessTick -- nTick 15672 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:47:53 CMasternodeSync::ProcessTick -- nTick 15678 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:47:59 CMasternodeSync::ProcessTick -- nTick 15684 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:48:05 CMasternodeSync::ProcessTick -- nTick 15690 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:48:11 CMasternodeSync::ProcessTick -- nTick 15696 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:48:17 CMasternodeSync::ProcessTick -- nTick 15702 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:48:23 CMasternodeSync::ProcessTick -- nTick 15708 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:48:24 connect() to [2001:19f0:5001:2490::1]:18168 failed: Network is unreachable (101)
-2026-12-04 13:48:24 connect() to [2001:19f0:5:21e6::1]:18168 failed: Network is unreachable (101)
-2026-12-04 13:48:29 CMasternodeSync::ProcessTick -- nTick 15714 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:48:35 CMasternodeSync::ProcessTick -- nTick 15720 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:48:41 CMasternodeSync::ProcessTick -- nTick 15726 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:48:47 CMasternodeSync::ProcessTick -- nTick 15732 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:48:53 CMasternodeSync::ProcessTick -- nTick 15738 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:48:59 CMasternodeSync::ProcessTick -- nTick 15744 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:49:05 CMasternodeSync::ProcessTick -- nTick 15750 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:49:11 CMasternodeSync::ProcessTick -- nTick 15756 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:49:17 CMasternodeSync::ProcessTick -- nTick 15762 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:49:23 CMasternodeSync::ProcessTick -- nTick 15768 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:49:29 CMasternodeSync::ProcessTick -- nTick 15774 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:49:35 CMasternodeSync::ProcessTick -- nTick 15780 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:49:36 connect() to [2001:19f0:5001:2490::1]:18168 failed: Network is unreachable (101)
-2026-12-04 13:49:41 CMasternodeSync::ProcessTick -- nTick 15786 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:49:47 CMasternodeSync::ProcessTick -- nTick 15792 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:49:53 CMasternodeSync::ProcessTick -- nTick 15798 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:49:59 CMasternodeSync::ProcessTick -- nTick 15804 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:50:05 CMasternodeSync::ProcessTick -- nTick 15810 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:50:11 CMasternodeSync::ProcessTick -- nTick 15816 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:50:17 CMasternodeSync::ProcessTick -- nTick 15822 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:50:23 CMasternodeSync::ProcessTick -- nTick 15828 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:50:29 CMasternodeSync::ProcessTick -- nTick 15834 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:50:35 CMasternodeSync::ProcessTick -- nTick 15840 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:50:41 CMasternodeSync::ProcessTick -- nTick 15846 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:50:47 CMasternodeSync::ProcessTick -- nTick 15852 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:50:53 connect() to [2001:19f0:5001:2490::1]:18168 failed: Network is unreachable (101)
-2026-12-04 13:50:53 CMasternodeSync::ProcessTick -- nTick 15858 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:50:54 connect() to [2001:19f0:5:21e6::1]:18168 failed: Network is unreachable (101)
-2026-12-04 13:50:59 CMasternodeSync::ProcessTick -- nTick 15864 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:51:05 CMasternodeSync::ProcessTick -- nTick 15870 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:51:11 CMasternodeSync::ProcessTick -- nTick 15876 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:51:17 CMasternodeSync::ProcessTick -- nTick 15882 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:51:23 CMasternodeSync::ProcessTick -- nTick 15888 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:51:29 CMasternodeSync::ProcessTick -- nTick 15894 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:51:35 CMasternodeSync::ProcessTick -- nTick 15900 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:51:41 CMasternodeSync::ProcessTick -- nTick 15906 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:51:47 CMasternodeSync::ProcessTick -- nTick 15912 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:51:53 CMasternodeSync::ProcessTick -- nTick 15918 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:51:59 CMasternodeSync::ProcessTick -- nTick 15924 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:52:05 CMasternodeSync::ProcessTick -- nTick 15930 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:52:05 Failed to open new connection, already connected
-2026-12-04 13:52:11 CMasternodeSync::ProcessTick -- nTick 15936 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:52:17 CMasternodeSync::ProcessTick -- nTick 15942 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:52:23 CMasternodeSync::ProcessTick -- nTick 15948 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:52:29 CMasternodeSync::ProcessTick -- nTick 15954 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:52:35 CMasternodeSync::ProcessTick -- nTick 15960 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:52:41 CMasternodeSync::ProcessTick -- nTick 15966 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:52:47 CMasternodeSync::ProcessTick -- nTick 15972 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:52:53 CMasternodeSync::ProcessTick -- nTick 15978 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:52:59 CMasternodeSync::ProcessTick -- nTick 15984 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:53:05 CMasternodeSync::ProcessTick -- nTick 15990 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:53:11 CMasternodeSync::ProcessTick -- nTick 15996 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:53:17 CMasternodeSync::ProcessTick -- nTick 16002 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:53:22 connect() to [2001:19f0:5001:2490::1]:18168 failed: Network is unreachable (101)
-2026-12-04 13:53:23 CMasternodeSync::ProcessTick -- nTick 16008 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:53:29 CMasternodeSync::ProcessTick -- nTick 16014 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:53:35 CMasternodeSync::ProcessTick -- nTick 16020 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:53:41 CMasternodeSync::ProcessTick -- nTick 16026 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:53:47 CMasternodeSync::ProcessTick -- nTick 16032 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:53:53 CMasternodeSync::ProcessTick -- nTick 16038 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:53:59 CMasternodeSync::ProcessTick -- nTick 16044 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:54:05 CMasternodeSync::ProcessTick -- nTick 16050 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:54:11 CMasternodeSync::ProcessTick -- nTick 16056 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:54:17 CMasternodeSync::ProcessTick -- nTick 16062 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:54:23 CMasternodeSync::ProcessTick -- nTick 16068 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:54:29 CMasternodeSync::ProcessTick -- nTick 16074 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:54:35 CMasternodeSync::ProcessTick -- nTick 16080 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:54:39 connect() to [2001:19f0:5001:2490::1]:18168 failed: Network is unreachable (101)
-2026-12-04 13:54:41 CMasternodeSync::ProcessTick -- nTick 16086 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:54:47 CMasternodeSync::ProcessTick -- nTick 16092 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:54:53 CMasternodeSync::ProcessTick -- nTick 16098 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:54:59 CMasternodeSync::ProcessTick -- nTick 16104 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:55:05 CMasternodeSync::ProcessTick -- nTick 16110 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:55:11 CMasternodeSync::ProcessTick -- nTick 16116 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:55:17 CMasternodeSync::ProcessTick -- nTick 16122 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:55:23 CMasternodeSync::ProcessTick -- nTick 16128 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:55:29 CMasternodeSync::ProcessTick -- nTick 16134 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:55:35 CMasternodeSync::ProcessTick -- nTick 16140 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:55:41 CMasternodeSync::ProcessTick -- nTick 16146 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:55:47 CMasternodeSync::ProcessTick -- nTick 16152 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:55:53 CMasternodeSync::ProcessTick -- nTick 16158 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:55:57 Failed to open new connection, already connected
-2026-12-04 13:55:59 CMasternodeSync::ProcessTick -- nTick 16164 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:56:05 CMasternodeSync::ProcessTick -- nTick 16170 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:56:11 CMasternodeSync::ProcessTick -- nTick 16176 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:56:17 CMasternodeSync::ProcessTick -- nTick 16182 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:56:23 CMasternodeSync::ProcessTick -- nTick 16188 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:56:29 CMasternodeSync::ProcessTick -- nTick 16194 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:56:35 CMasternodeSync::ProcessTick -- nTick 16200 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
-2026-12-04 13:56:41 CMasternodeSync::ProcessTick -- nTick 16206 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:33:37 CMasternodeSync::ProcessTick -- nTick 15672 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:33:43 CMasternodeSync::ProcessTick -- nTick 15678 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:33:49 CMasternodeSync::ProcessTick -- nTick 15684 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:33:55 CMasternodeSync::ProcessTick -- nTick 15690 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:34:01 CMasternodeSync::ProcessTick -- nTick 15696 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:34:07 CMasternodeSync::ProcessTick -- nTick 15702 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:34:13 CMasternodeSync::ProcessTick -- nTick 15708 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:34:19 CMasternodeSync::ProcessTick -- nTick 15714 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:34:25 CMasternodeSync::ProcessTick -- nTick 15720 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:34:31 CMasternodeSync::ProcessTick -- nTick 15726 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:34:37 CMasternodeSync::ProcessTick -- nTick 15732 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:34:38 connect() to [2001:19f0:5001:2490::1]:18168 failed: Network is unreachable (101)
+2026-12-04 23:34:38 connect() to [2001:19f0:5:21e6::1]:18168 failed: Network is unreachable (101)
+2026-12-04 23:34:43 CMasternodeSync::ProcessTick -- nTick 15738 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:34:49 CMasternodeSync::ProcessTick -- nTick 15744 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:34:55 CMasternodeSync::ProcessTick -- nTick 15750 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:35:01 CMasternodeSync::ProcessTick -- nTick 15756 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:35:07 CMasternodeSync::ProcessTick -- nTick 15762 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:35:13 CMasternodeSync::ProcessTick -- nTick 15768 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:35:19 CMasternodeSync::ProcessTick -- nTick 15774 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:35:25 CMasternodeSync::ProcessTick -- nTick 15780 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:35:31 CMasternodeSync::ProcessTick -- nTick 15786 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:35:37 CMasternodeSync::ProcessTick -- nTick 15792 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:35:43 CMasternodeSync::ProcessTick -- nTick 15798 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:35:49 CMasternodeSync::ProcessTick -- nTick 15804 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:35:50 Failed to open new connection, already connected
+2026-12-04 23:35:55 CMasternodeSync::ProcessTick -- nTick 15810 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:36:01 CMasternodeSync::ProcessTick -- nTick 15816 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:36:07 CMasternodeSync::ProcessTick -- nTick 15822 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:36:13 CMasternodeSync::ProcessTick -- nTick 15828 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:36:19 CMasternodeSync::ProcessTick -- nTick 15834 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:36:25 CMasternodeSync::ProcessTick -- nTick 15840 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:36:31 CMasternodeSync::ProcessTick -- nTick 15846 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:36:37 CMasternodeSync::ProcessTick -- nTick 15852 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:36:43 CMasternodeSync::ProcessTick -- nTick 15858 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:36:49 CMasternodeSync::ProcessTick -- nTick 15864 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:36:55 CMasternodeSync::ProcessTick -- nTick 15870 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:37:01 CMasternodeSync::ProcessTick -- nTick 15876 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:37:07 CMasternodeSync::ProcessTick -- nTick 15882 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:37:07 Failed to open new connection, already connected
+2026-12-04 23:37:13 CMasternodeSync::ProcessTick -- nTick 15888 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:37:19 CMasternodeSync::ProcessTick -- nTick 15894 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:37:25 CMasternodeSync::ProcessTick -- nTick 15900 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:37:31 CMasternodeSync::ProcessTick -- nTick 15906 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:37:37 CMasternodeSync::ProcessTick -- nTick 15912 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:37:43 CMasternodeSync::ProcessTick -- nTick 15918 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:37:49 CMasternodeSync::ProcessTick -- nTick 15924 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:37:55 CMasternodeSync::ProcessTick -- nTick 15930 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:38:01 CMasternodeSync::ProcessTick -- nTick 15936 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:38:07 CMasternodeSync::ProcessTick -- nTick 15942 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:38:13 CMasternodeSync::ProcessTick -- nTick 15948 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:38:19 CMasternodeSync::ProcessTick -- nTick 15954 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:38:24 connect() to [2001:19f0:5001:2490::1]:18168 failed: Network is unreachable (101)
+2026-12-04 23:38:25 CMasternodeSync::ProcessTick -- nTick 15960 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:38:31 CMasternodeSync::ProcessTick -- nTick 15966 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:38:37 CMasternodeSync::ProcessTick -- nTick 15972 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:38:43 CMasternodeSync::ProcessTick -- nTick 15978 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:38:49 CMasternodeSync::ProcessTick -- nTick 15984 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:38:55 CMasternodeSync::ProcessTick -- nTick 15990 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:39:01 CMasternodeSync::ProcessTick -- nTick 15996 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:39:07 CMasternodeSync::ProcessTick -- nTick 16002 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:39:13 CMasternodeSync::ProcessTick -- nTick 16008 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:39:19 CMasternodeSync::ProcessTick -- nTick 16014 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:39:25 CMasternodeSync::ProcessTick -- nTick 16020 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:39:31 CMasternodeSync::ProcessTick -- nTick 16026 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:39:37 CMasternodeSync::ProcessTick -- nTick 16032 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:39:41 Failed to open new connection, already connected
+2026-12-04 23:39:43 CMasternodeSync::ProcessTick -- nTick 16038 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:39:49 CMasternodeSync::ProcessTick -- nTick 16044 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:39:55 CMasternodeSync::ProcessTick -- nTick 16050 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:40:01 CMasternodeSync::ProcessTick -- nTick 16056 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:40:07 CMasternodeSync::ProcessTick -- nTick 16062 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:40:13 CMasternodeSync::ProcessTick -- nTick 16068 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:40:19 CMasternodeSync::ProcessTick -- nTick 16074 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:40:25 CMasternodeSync::ProcessTick -- nTick 16080 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:40:31 CMasternodeSync::ProcessTick -- nTick 16086 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:40:37 CMasternodeSync::ProcessTick -- nTick 16092 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:40:43 CMasternodeSync::ProcessTick -- nTick 16098 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:40:49 CMasternodeSync::ProcessTick -- nTick 16104 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:40:55 CMasternodeSync::ProcessTick -- nTick 16110 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:40:59 Failed to open new connection, already connected
+2026-12-04 23:41:00 connect() to [2001:19f0:5:21e6::1]:18168 failed: Network is unreachable (101)
+2026-12-04 23:41:01 CMasternodeSync::ProcessTick -- nTick 16116 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:41:07 CMasternodeSync::ProcessTick -- nTick 16122 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:41:13 CMasternodeSync::ProcessTick -- nTick 16128 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:41:19 CMasternodeSync::ProcessTick -- nTick 16134 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:41:25 CMasternodeSync::ProcessTick -- nTick 16140 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:41:31 CMasternodeSync::ProcessTick -- nTick 16146 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:41:37 CMasternodeSync::ProcessTick -- nTick 16152 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:41:43 CMasternodeSync::ProcessTick -- nTick 16158 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:41:49 CMasternodeSync::ProcessTick -- nTick 16164 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:41:55 CMasternodeSync::ProcessTick -- nTick 16170 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:42:01 CMasternodeSync::ProcessTick -- nTick 16176 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:42:07 CMasternodeSync::ProcessTick -- nTick 16182 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:42:11 Failed to open new connection, already connected
+2026-12-04 23:42:12 connect() to [2001:19f0:5:21e6::1]:18168 failed: Network is unreachable (101)
+2026-12-04 23:42:13 CMasternodeSync::ProcessTick -- nTick 16188 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:42:19 CMasternodeSync::ProcessTick -- nTick 16194 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:42:25 CMasternodeSync::ProcessTick -- nTick 16200 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
+2026-12-04 23:42:31 CMasternodeSync::ProcessTick -- nTick 16206 nCurrentAsset 0 nTriedPeerCount 0 nSyncProgress -0.250000
 --- end debug.log tail ---
 SYNC_INCOMPLETE blocks=0 headers=0
