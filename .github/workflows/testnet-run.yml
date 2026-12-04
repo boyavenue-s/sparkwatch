@@ -64,6 +64,7 @@ jobs:
             echo "runner: $(uname -srm)"
             "$FIROD" --version | head -1
             echo "addnodes: 95.179.133.22:18168 (evo1) 45.63.5.36:18168 (evo2) 52.175.244.22:18168 (fixed seed pnSeed6_test) evo1.firo.org evo2.firo.org"
+            echo "onlynet: ipv4 (forced IPv4-only; run 5 debug.log showed IPv6 peers failing 'Network is unreachable' on this runner)"
           } > "$WS/testnet-progress.txt"
 
           # Runs 1-3 relied on DNS seeds alone and never received a single
@@ -71,12 +72,17 @@ jobs:
           # Force connections to every testnet seed in the Firo source:
           # DNS seeds evo1/evo2 (chainparams.cpp) and the fixed seed
           # pnSeed6_test (chainparamsseeds.h = 52.175.244.22:18168).
+          # Run 6: also force IPv4-only. Run 5's debug.log showed firod
+          # spending the run on IPv6 peers that fail "Network is
+          # unreachable" (the runner has no IPv6 egress), while the IPv4
+          # addnodes never connected. -onlynet=ipv4 stops IPv6 attempts.
           "$FIROD" -testnet -datadir="$DATA" -daemon -server -txindex=0 \
             -addnode=95.179.133.22:18168 \
             -addnode=45.63.5.36:18168 \
             -addnode=52.175.244.22:18168 \
             -addnode=evo1.firo.org:18168 \
-            -addnode=evo2.firo.org:18168
+            -addnode=evo2.firo.org:18168 \
+            -onlynet=ipv4
           echo "firod start exit: $?" >> "$WS/testnet-progress.txt"
 
           # Wait for RPC to come up.
