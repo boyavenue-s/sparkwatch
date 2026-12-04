@@ -5,9 +5,10 @@
 Spark Names are rented, not owned. Every name has a `validUntil` block
 height; when the chain passes it, the name lapses and *anyone* can
 register it. A 1-character name costs 1,000 FIRO a year, a 2-character
-name 100 FIRO a year — yet no wallet warns the owner before expiry.
-There is no email, no push notification, no countdown anywhere. The
-name just stops being yours.
+name 100 FIRO a year — and the latest Firo Core wallet does show the
+expiry date for your own names — but only when you open it and look.
+There is no email, no push notification, no warning that reaches you
+on its own. The name just stops being yours.
 
 sparkwatch is the missing warning:
 
